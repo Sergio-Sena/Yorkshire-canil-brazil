@@ -251,7 +251,11 @@ function renderVideoSection(container, items, aspect) {
   container.appendChild(wrapper);
 }
 
-loadMedia();
+if ('requestIdleCallback' in window) {
+  requestIdleCallback(loadMedia, { timeout: 2000 });
+} else {
+  setTimeout(loadMedia, 200);
+}
 
 // WhatsApp UTM tracking: identifica origem do lead e persiste na sessao
 function bindWhatsAppLinks() {

@@ -233,10 +233,7 @@
     />
     <link rel="stylesheet" href="css/style.css" />
     <link rel="preload" href="data/media.json" as="fetch" crossorigin />
-    <link rel="preload" href="images/posters/natv-Video1.webp" as="image" />
-    <link rel="preload" href="images/posters/promocional-institucional.webp" as="image" />
-    <link rel="preload" href="images/posters/famoso-celso-russomano-01.webp" as="image" />
-    <link rel="preload" href="images/posters/campanha-01.webp" as="image" />
+    <link rel="preload" href="images/posters/natv-Video1.webp" as="image" fetchpriority="high" />
   </head>
   <body>
     <!-- Google Tag Manager (noscript) -->
@@ -303,7 +300,11 @@
 
       <section id="titulos" aria-label="Títulos e conquistas">
         <h2>Nossos Títulos e Conquistas</h2>
-        <div id="titulos-videos-grid"></div>
+        <div id="titulos-videos-grid">
+          <div class="video-section-skeleton" aria-hidden="true">
+            <div class="video-section-skeleton-player"></div>
+          </div>
+        </div>
         <div class="titulos-grid">
           <div class="titulo-card">
             <span class="titulo-icon">🏆</span>
@@ -322,18 +323,30 @@
 
       <section id="famosos" aria-label="Alguns famosos">
         <h2>ALGUNS FAMOSOS</h2>
-        <div id="famosos-grid"></div>
+        <div id="famosos-grid">
+          <div class="video-section-skeleton" aria-hidden="true">
+            <div class="video-section-skeleton-player"></div>
+          </div>
+        </div>
       </section>
 
       <section id="natv" aria-label="Na Mídia">
         <h2>Na Mídia 📺</h2>
-        <div id="natv-grid"></div>
+        <div id="natv-grid">
+          <div class="video-section-skeleton" aria-hidden="true">
+            <div class="video-section-skeleton-player" style="background-image:url('images/posters/natv-Video1.webp');background-size:cover;background-position:center"></div>
+          </div>
+        </div>
       </section>
 
       <section id="emocoes" aria-label="Emoções reais">
         <h2>Emoções Reais</h2>
         <p class="section-subtitle">Famílias que confiaram em nós.</p>
-        <div id="emocoes-grid"></div>
+        <div id="emocoes-grid">
+          <div class="video-section-skeleton" aria-hidden="true">
+            <div class="video-section-skeleton-player"></div>
+          </div>
+        </div>
         <button class="btn-ver-todos" id="btn-ver-todos-emocoes">
           Ver todos (+14 vídeos)
         </button>

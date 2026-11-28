@@ -1305,6 +1305,31 @@ footer {
 .titulos-grid .reveal:nth-child(2) { transition-delay: 100ms; }
 .titulos-grid .reveal:nth-child(3) { transition-delay: 200ms; }
 
+/* ===== VIDEO SKELETON (placeholder antes do JS carregar) ===== */
+.video-section-skeleton {
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+.video-section-skeleton-player {
+  width: 100%;
+  aspect-ratio: 16/9;
+  border-radius: var(--radius);
+  background: var(--color-bg-alt);
+  animation: skeleton-pulse 1.5s ease-in-out infinite;
+}
+
+#titulos-videos-grid .video-section-skeleton-player {
+  aspect-ratio: 9/16;
+  max-width: 320px;
+  margin: 0 auto;
+}
+
+@keyframes skeleton-pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
+
 /* ===== REDUCED MOTION ===== */
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {
