@@ -90,22 +90,26 @@ async function loadMedia() {
     const natvGrid = document.getElementById("natv-grid");
 
     if (natvGrid && data.natv) {
-      renderVideoSection(natvGrid, data.natv, "16/9");
+      const existing = natvGrid.querySelector('.video-section');
+      renderVideoSection(natvGrid, data.natv.slice(1), "16/9", existing);
       bindWhatsAppLinks();
     }
 
     if (titulosVideosGrid && data.titulosVideos) {
-      renderVideoSection(titulosVideosGrid, data.titulosVideos, "9/16");
+      const existing = titulosVideosGrid.querySelector('.video-section');
+      renderVideoSection(titulosVideosGrid, data.titulosVideos.slice(1), "9/16", existing);
       bindWhatsAppLinks();
     }
 
     if (famososGrid && data.famosos) {
-      renderVideoSection(famososGrid, data.famosos, "16/9");
+      const existing = famososGrid.querySelector('.video-section');
+      renderVideoSection(famososGrid, data.famosos.slice(1), "16/9", existing);
       bindWhatsAppLinks();
     }
 
     if (emocoesGrid && data.emocoes) {
-      renderVideoSection(emocoesGrid, data.emocoes, "16/9");
+      const existing = emocoesGrid.querySelector('.video-section');
+      renderVideoSection(emocoesGrid, data.emocoes.slice(1), "16/9", existing);
       bindWhatsAppLinks();
 
       const btnVerTodos = document.getElementById("btn-ver-todos-emocoes");
@@ -178,35 +182,43 @@ function renderCarousel(container, items) {
   btnNext.style.opacity = items.length > 3 ? "1" : "0";
 }
 
-function renderVideoSection(container, items, aspect) {
+function renderVideoSection(container, items, aspect, existingWrapper) {
+  if (!items || items.length === 0) return;
   const first = items[0];
-  const wrapper = document.createElement("div");
-  wrapper.className = "video-section";
+  const wrapper = existingWrapper || document.createElement("div");
+  if (!existingWrapper) {
+    wrapper.className = "video-section";
+  }
 
-  // Player com fade
-  const playerWrap = document.createElement("div");
-  playerWrap.className = "video-section-player-wrap";
-  const player = document.createElement("video");
-  player.className = "video-section-player";
-  player.controls = true;
-  player.preload = "metadata";
-  player.style.aspectRatio = aspect;
-  if (first.poster) player.poster = first.poster;
-  player.src = first.src;
-  playerWrap.appendChild(player);
+  let playerWrap = wrapper.querySelector('.video-section-player-wrap');
+  let player = wrapper.querySelector('.video-section-player');
 
-  // CTA contextual
-  const hasCta = items.some(i => i.nome);
-  if (hasCta) {
-    const ctaText = items[0].cta || "🐾 Quero um filhote como o deles";
-    const ctaMsg = items[0].ctaMsg || "Olá! Vi os vídeos dos famosos no site e quero saber mais sobre os filhotes disponíveis!";
-    const cta = document.createElement("a");
-    cta.className = "video-section-cta btn-primary";
-    cta.target = "_blank";
-    cta.rel = "noopener";
-    cta.textContent = ctaText;
-    cta.href = `https://wa.me/5511977118201?text=${encodeURIComponent(ctaMsg)}`;
-    playerWrap.appendChild(cta);
+  if (!existingWrapper) {
+    playerWrap = document.createElement("div");
+    playerWrap.className = "video-section-player-wrap";
+    player = document.createElement("video");
+    player.className = "video-section-player";
+    player.controls = true;
+    player.preload = "none";
+    player.style.aspectRatio = aspect;
+    if (first.poster) player.poster = first.poster;
+    player.src = first.src;
+    playerWrap.appendChild(player);
+
+    const hasCta = items.some(i => i.nome);
+    if (hasCta) {
+      const ctaText = items[0].cta || "🐾 Quero um filhote como o deles";
+      const ctaMsg = items[0].ctaMsg || "Olá! Vi os vídeos dos famosos no site e quero saber mais sobre os filhotes disponíveis!";
+      const cta = document.createElement("a");
+      cta.className = "video-section-cta btn-primary";
+      cta.target = "_blank";
+      cta.rel = "noopener";
+      cta.textContent = ctaText;
+      cta.href = `https://wa.me/5511977118201?text=${encodeURIComponent(ctaMsg)}`;
+      playerWrap.appendChild(cta);
+    }
+    wrapper.appendChild(playerWrap);
+    container.appendChild(wrapper);
   }
 
   const thumbTrack = document.createElement("div");
@@ -219,7 +231,6 @@ function renderVideoSection(container, items, aspect) {
     if (item.poster) thumb.style.backgroundImage = `url('${item.poster}')`;
 
     thumb.addEventListener("click", () => {
-      // Fade out
       player.classList.add("fading");
       setTimeout(() => {
         player.pause();
@@ -249,9 +260,7 @@ function renderVideoSection(container, items, aspect) {
     }
   });
 
-  wrapper.appendChild(playerWrap);
-  if (items.length > 1) wrapper.appendChild(thumbTrack);
-  container.appendChild(wrapper);
+  if (items.length > 0) wrapper.appendChild(thumbTrack);
 }
 
 loadMedia();
