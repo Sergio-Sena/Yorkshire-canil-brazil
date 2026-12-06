@@ -179,6 +179,10 @@ function renderCarousel(container, items) {
 }
 
 function renderVideoSection(container, items, aspect) {
+  // Remove skeleton before injecting real content
+  const skeleton = container.querySelector(".video-section-skeleton");
+  if (skeleton) skeleton.remove();
+
   const first = items[0];
   const wrapper = document.createElement("div");
   wrapper.className = "video-section";
@@ -249,6 +253,10 @@ function renderVideoSection(container, items, aspect) {
   wrapper.appendChild(playerWrap);
   if (items.length > 1) wrapper.appendChild(thumbTrack);
   container.appendChild(wrapper);
+
+  // Ensure parent section becomes visible (IntersectionObserver may have run before JS injection)
+  const section = container.closest("section.reveal:not(.revealed)");
+  if (section) section.classList.add("revealed");
 }
 
 if ('requestIdleCallback' in window) {
