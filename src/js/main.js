@@ -120,62 +120,9 @@ async function loadMedia() {
       }
     }
   } catch (e) {
+    // eslint-disable-next-line no-console
     console.error("Erro ao carregar mídias:", e);
   }
-}
-
-function renderCarousel(container, items) {
-  const wrapper = document.createElement("div");
-  wrapper.className = "carousel";
-
-  const track = document.createElement("div");
-  track.className = "carousel-track";
-
-  items.forEach(item => {
-    track.innerHTML += `<div class="filhote-card">
-      <img src="${item.src}" alt="${item.nome}" loading="lazy" width="280" height="280" />
-      <div class="filhote-info">
-        <h3>${item.nome}</h3>
-        <p>${item.info}</p>
-      </div>
-    </div>`;
-  });
-
-  const btnPrev = document.createElement("button");
-  btnPrev.className = "carousel-btn carousel-btn-prev";
-  btnPrev.setAttribute("aria-label", "Anterior");
-  btnPrev.innerHTML = "&#10094;";
-
-  const btnNext = document.createElement("button");
-  btnNext.className = "carousel-btn carousel-btn-next";
-  btnNext.setAttribute("aria-label", "Próximo");
-  btnNext.innerHTML = "&#10095;";
-
-  wrapper.appendChild(btnPrev);
-  wrapper.appendChild(track);
-  wrapper.appendChild(btnNext);
-  container.appendChild(wrapper);
-
-  function getScrollAmount() {
-    const item = track.querySelector(".filhote-card");
-    return item ? item.offsetWidth + parseInt(getComputedStyle(track).gap || 16) : 300;
-  }
-
-  btnPrev.addEventListener("click", () => {
-    track.scrollBy({ left: -getScrollAmount(), behavior: "smooth" });
-  });
-
-  btnNext.addEventListener("click", () => {
-    track.scrollBy({ left: getScrollAmount(), behavior: "smooth" });
-  });
-
-  track.addEventListener("scroll", () => {
-    btnPrev.style.opacity = track.scrollLeft > 0 ? "1" : "0";
-    btnNext.style.opacity = track.scrollLeft < track.scrollWidth - track.clientWidth - 10 ? "1" : "0";
-  });
-
-  btnPrev.style.opacity = "0";
-  btnNext.style.opacity = items.length > 3 ? "1" : "0";
 }
 
 function renderVideoSection(container, items, aspect) {
