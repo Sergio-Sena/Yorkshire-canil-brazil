@@ -1,54 +1,54 @@
 {
   "natv": [
-    { "src": "videos/na tv/Video1.mp4", "nome": "Escolinha do João", "poster": "images/posters/natv-Video1.webp", "cta": "📺 Quero um filhote igual ao da TV", "ctaMsg": "Olá! Vi o Yorkshire Canil Brazil na TV e quero saber mais sobre os filhotes disponíveis!" },
-    { "src": "videos/na tv/Video2.mp4", "nome": "Segurança do Pet", "poster": "images/posters/natv-Video2.webp" },
-    { "src": "videos/na tv/video3.mp4", "nome": "Rede Mais Família", "poster": "images/posters/natv-video3.webp" },
-    { "src": "videos/na tv/video4.mp4", "nome": "Rede Mais Família 2", "poster": "images/posters/natv-video4.webp" },
-    { "src": "videos/na tv/video5.mp4", "nome": "Meu Pet Cast", "poster": "images/posters/natv-video5.webp" },
-    { "src": "videos/na tv/video6.mp4", "nome": "Meu Pet Cast 2", "poster": "images/posters/natv-video6.webp" },
-    { "src": "videos/na tv/video7.mp4", "nome": "Denúncia", "poster": "images/posters/natv-video7.webp" },
-    { "src": "videos/na tv/video8.mp4", "nome": "Comprar ou Adotar", "poster": "images/posters/natv-video8.webp" },
-    { "src": "videos/na tv/video9 (Tv record) .mp4", "nome": "Gravação Rede Record", "poster": "images/posters/natv-video9 (Tv record) .webp" }
+    { "src": "https://yorkshire.sstechnologies-cloud.com/videos/na tv/Video1.mp4", "nome": "Escolinha do João", "poster": "images/posters/natv-Video1.webp", "cta": "📺 Quero um filhote igual ao da TV", "ctaMsg": "Olá! Vi o Yorkshire Canil Brazil na TV e quero saber mais sobre os filhotes disponíveis!" },
+    { "src": "https://yorkshire.sstechnologies-cloud.com/videos/na tv/Video2.mp4", "nome": "Segurança do Pet", "poster": "images/posters/natv-Video2.webp" },
+    { "src": "https://yorkshire.sstechnologies-cloud.com/videos/na tv/video3.mp4", "nome": "Rede Mais Família", "poster": "images/posters/natv-video3.webp" },
+    { "src": "https://yorkshire.sstechnologies-cloud.com/videos/na tv/video4.mp4", "nome": "Rede Mais Família 2", "poster": "images/posters/natv-video4.webp" },
+    { "src": "https://yorkshire.sstechnologies-cloud.com/videos/na tv/video5.mp4", "nome": "Meu Pet Cast", "poster": "images/posters/natv-video5.webp" },
+    { "src": "https://yorkshire.sstechnologies-cloud.com/videos/na tv/video6.mp4", "nome": "Meu Pet Cast 2", "poster": "images/posters/natv-video6.webp" },
+    { "src": "https://yorkshire.sstechnologies-cloud.com/videos/na tv/video7.mp4", "nome": "Denúncia", "poster": "images/posters/natv-video7.webp" },
+    { "src": "https://yorkshire.sstechnologies-cloud.com/videos/na tv/video8.mp4", "nome": "Comprar ou Adotar", "poster": "images/posters/natv-video8.webp" },
+    { "src": "https://yorkshire.sstechnologies-cloud.com/videos/na tv/video9 (Tv record) .mp4", "nome": "Gravação Rede Record", "poster": "images/posters/natv-video9 (Tv record) .webp" }
   ],
   "titulosVideos": [
-    { "src": "videos/promocionais/promocional-institucional.mp4", "poster": "images/posters/promocional-institucional.webp" },
-    { "src": "videos/promocionais/promocional-01.mp4", "poster": "images/posters/promocional-01.webp" }
+    { "src": "https://yorkshire.sstechnologies-cloud.com/videos/promocionais/promocional-institucional.mp4", "poster": "images/posters/promocional-institucional.webp" },
+    { "src": "https://yorkshire.sstechnologies-cloud.com/videos/promocionais/promocional-01.mp4", "poster": "images/posters/promocional-01.webp" }
   ],
   "famosos": [
-    { "src": "videos/famosos/famoso-celso-russomano-01.mp4", "nome": "Celso Russomanno", "profissao": "Jornalista, apresentador e Deputado Federal", "poster": "images/posters/famoso-celso-russomano-01.webp", "cta": "🐾 Quero um filhote como o deles", "ctaMsg": "Olá! Vi os vídeos dos famosos no site e quero saber mais sobre os filhotes disponíveis!" },
-    { "src": "videos/famosos/famoso-celso-russomano-02.mp4", "nome": "Celso Russomanno", "profissao": "Jornalista, apresentador e Deputado Federal", "poster": "images/posters/famoso-celso-russomano-02.webp" },
-    { "src": "videos/famosos/famoso-fabio-junior.mp4", "nome": "Fábio Jr.", "profissao": "Cantor, compositor e ator", "poster": "images/posters/famoso-fabio-junior.webp" },
-    { "src": "videos/famosos/famoso-sidnei-magal.mp4", "nome": "Sidney Magal", "profissao": "Cantor, dançarino, ator e dublador", "poster": "images/posters/famoso-sidnei-magal.webp" },
-    { "src": "videos/famosos/famoso-fernanda-vasconcelos.mp4", "nome": "Fernanda Vasconcellos", "profissao": "Atriz e ex-modelo", "poster": "images/posters/famoso-fernanda-vasconcelos.webp" },
-    { "src": "videos/famosos/famoso-hulk-magrelo.mp4", "nome": "Hulk Magrelo", "profissao": "Humorista e personagem de TV", "poster": "images/posters/famoso-hulk-magrelo.webp" },
-    { "src": "videos/famosos/famoso-evandro-santos.mp4", "nome": "Evandro Santo", "profissao": "Humorista, ator e apresentador", "poster": "images/posters/famoso-evandro-santos.webp" },
-    { "src": "videos/famosos/famoso-tales-coutinho.mp4", "nome": "Tales Coutinho", "profissao": "Piloto de automobilismo", "poster": "images/posters/famoso-tales-coutinho.webp" },
-    { "src": "videos/famosos/famoso-isacfarias.mp4", "nome": "Isac Farias", "profissao": "Jogador de futebol do Palmeiras", "poster": "images/posters/famoso-isacfarias.webp" },
-    { "src": "videos/famosos/famoso-renatto-vencancio.mp4", "nome": "Renatto Vencancio", "profissao": "Apresentador, cantor, ator e palestrante", "poster": "images/posters/famoso-renatto-vencancio.webp" },
-    { "src": "videos/famosos/famoso-dionizio-santos.mp4", "nome": "Dionísio Freitas", "profissao": "Apresentador de televisão e comunicador", "poster": "images/posters/famoso-dionizio-santos.webp" }
+    { "src": "https://yorkshire.sstechnologies-cloud.com/videos/famosos/famoso-celso-russomano-01.mp4", "nome": "Celso Russomanno", "profissao": "Jornalista, apresentador e Deputado Federal", "poster": "images/posters/famoso-celso-russomano-01.webp", "cta": "🐾 Quero um filhote como o deles", "ctaMsg": "Olá! Vi os vídeos dos famosos no site e quero saber mais sobre os filhotes disponíveis!" },
+    { "src": "https://yorkshire.sstechnologies-cloud.com/videos/famosos/famoso-celso-russomano-02.mp4", "nome": "Celso Russomanno", "profissao": "Jornalista, apresentador e Deputado Federal", "poster": "images/posters/famoso-celso-russomano-02.webp" },
+    { "src": "https://yorkshire.sstechnologies-cloud.com/videos/famosos/famoso-fabio-junior.mp4", "nome": "Fábio Jr.", "profissao": "Cantor, compositor e ator", "poster": "images/posters/famoso-fabio-junior.webp" },
+    { "src": "https://yorkshire.sstechnologies-cloud.com/videos/famosos/famoso-sidnei-magal.mp4", "nome": "Sidney Magal", "profissao": "Cantor, dançarino, ator e dublador", "poster": "images/posters/famoso-sidnei-magal.webp" },
+    { "src": "https://yorkshire.sstechnologies-cloud.com/videos/famosos/famoso-fernanda-vasconcelos.mp4", "nome": "Fernanda Vasconcellos", "profissao": "Atriz e ex-modelo", "poster": "images/posters/famoso-fernanda-vasconcelos.webp" },
+    { "src": "https://yorkshire.sstechnologies-cloud.com/videos/famosos/famoso-hulk-magrelo.mp4", "nome": "Hulk Magrelo", "profissao": "Humorista e personagem de TV", "poster": "images/posters/famoso-hulk-magrelo.webp" },
+    { "src": "https://yorkshire.sstechnologies-cloud.com/videos/famosos/famoso-evandro-santos.mp4", "nome": "Evandro Santo", "profissao": "Humorista, ator e apresentador", "poster": "images/posters/famoso-evandro-santos.webp" },
+    { "src": "https://yorkshire.sstechnologies-cloud.com/videos/famosos/famoso-tales-coutinho.mp4", "nome": "Tales Coutinho", "profissao": "Piloto de automobilismo", "poster": "images/posters/famoso-tales-coutinho.webp" },
+    { "src": "https://yorkshire.sstechnologies-cloud.com/videos/famosos/famoso-isacfarias.mp4", "nome": "Isac Farias", "profissao": "Jogador de futebol do Palmeiras", "poster": "images/posters/famoso-isacfarias.webp" },
+    { "src": "https://yorkshire.sstechnologies-cloud.com/videos/famosos/famoso-renatto-vencancio.mp4", "nome": "Renatto Vencancio", "profissao": "Apresentador, cantor, ator e palestrante", "poster": "images/posters/famoso-renatto-vencancio.webp" },
+    { "src": "https://yorkshire.sstechnologies-cloud.com/videos/famosos/famoso-dionizio-santos.mp4", "nome": "Dionísio Freitas", "profissao": "Apresentador de televisão e comunicador", "poster": "images/posters/famoso-dionizio-santos.webp" }
   ],
   "emocoes": [
-    { "src": "videos/emocoes-reais/campanha-01.mp4", "poster": "images/posters/campanha-01.webp" },
-    { "src": "videos/emocoes-reais/campanha-02.mp4", "poster": "images/posters/campanha-02.webp" },
-    { "src": "videos/emocoes-reais/campanha-19.mp4", "poster": "images/posters/campanha-19.webp" },
-    { "src": "videos/emocoes-reais/campanha-20.mp4", "poster": "images/posters/campanha-20.webp" },
-    { "src": "videos/emocoes-reais/campanha-03.mp4", "poster": "images/posters/campanha-03.webp" },
-    { "src": "videos/emocoes-reais/campanha-04.mp4", "poster": "images/posters/campanha-04.webp" }
+    { "src": "https://yorkshire.sstechnologies-cloud.com/videos/emocoes-reais/campanha-01.mp4", "poster": "images/posters/campanha-01.webp" },
+    { "src": "https://yorkshire.sstechnologies-cloud.com/videos/emocoes-reais/campanha-02.mp4", "poster": "images/posters/campanha-02.webp" },
+    { "src": "https://yorkshire.sstechnologies-cloud.com/videos/emocoes-reais/campanha-19.mp4", "poster": "images/posters/campanha-19.webp" },
+    { "src": "https://yorkshire.sstechnologies-cloud.com/videos/emocoes-reais/campanha-20.mp4", "poster": "images/posters/campanha-20.webp" },
+    { "src": "https://yorkshire.sstechnologies-cloud.com/videos/emocoes-reais/campanha-03.mp4", "poster": "images/posters/campanha-03.webp" },
+    { "src": "https://yorkshire.sstechnologies-cloud.com/videos/emocoes-reais/campanha-04.mp4", "poster": "images/posters/campanha-04.webp" }
   ],
   "emocoesExtras": [
-    { "src": "videos/emocoes-reais/campanha-05.mp4", "poster": "images/posters/campanha-05.webp" },
-    { "src": "videos/emocoes-reais/campanha-06.mp4", "poster": "images/posters/campanha-06.webp" },
-    { "src": "videos/emocoes-reais/campanha-07.mp4", "poster": "images/posters/campanha-07.webp" },
-    { "src": "videos/emocoes-reais/campanha-08.mp4", "poster": "images/posters/campanha-08.webp" },
-    { "src": "videos/emocoes-reais/campanha-09.mp4", "poster": "images/posters/campanha-09.webp" },
-    { "src": "videos/emocoes-reais/campanha-10.mp4", "poster": "images/posters/campanha-10.webp" },
-    { "src": "videos/emocoes-reais/campanha-11.mp4", "poster": "images/posters/campanha-11.webp" },
-    { "src": "videos/emocoes-reais/campanha-12.mp4", "poster": "images/posters/campanha-12.webp" },
-    { "src": "videos/emocoes-reais/campanha-13.mp4", "poster": "images/posters/campanha-13.webp" },
-    { "src": "videos/emocoes-reais/campanha-14.mp4", "poster": "images/posters/campanha-14.webp" },
-    { "src": "videos/emocoes-reais/campanha-15.mp4", "poster": "images/posters/campanha-15.webp" },
-    { "src": "videos/emocoes-reais/campanha-16.mp4", "poster": "images/posters/campanha-16.webp" },
-    { "src": "videos/emocoes-reais/campanha-17.mp4", "poster": "images/posters/campanha-17.webp" },
-    { "src": "videos/emocoes-reais/campanha-18.mp4", "poster": "images/posters/campanha-18.webp" }
+    { "src": "https://yorkshire.sstechnologies-cloud.com/videos/emocoes-reais/campanha-05.mp4", "poster": "images/posters/campanha-05.webp" },
+    { "src": "https://yorkshire.sstechnologies-cloud.com/videos/emocoes-reais/campanha-06.mp4", "poster": "images/posters/campanha-06.webp" },
+    { "src": "https://yorkshire.sstechnologies-cloud.com/videos/emocoes-reais/campanha-07.mp4", "poster": "images/posters/campanha-07.webp" },
+    { "src": "https://yorkshire.sstechnologies-cloud.com/videos/emocoes-reais/campanha-08.mp4", "poster": "images/posters/campanha-08.webp" },
+    { "src": "https://yorkshire.sstechnologies-cloud.com/videos/emocoes-reais/campanha-09.mp4", "poster": "images/posters/campanha-09.webp" },
+    { "src": "https://yorkshire.sstechnologies-cloud.com/videos/emocoes-reais/campanha-10.mp4", "poster": "images/posters/campanha-10.webp" },
+    { "src": "https://yorkshire.sstechnologies-cloud.com/videos/emocoes-reais/campanha-11.mp4", "poster": "images/posters/campanha-11.webp" },
+    { "src": "https://yorkshire.sstechnologies-cloud.com/videos/emocoes-reais/campanha-12.mp4", "poster": "images/posters/campanha-12.webp" },
+    { "src": "https://yorkshire.sstechnologies-cloud.com/videos/emocoes-reais/campanha-13.mp4", "poster": "images/posters/campanha-13.webp" },
+    { "src": "https://yorkshire.sstechnologies-cloud.com/videos/emocoes-reais/campanha-14.mp4", "poster": "images/posters/campanha-14.webp" },
+    { "src": "https://yorkshire.sstechnologies-cloud.com/videos/emocoes-reais/campanha-15.mp4", "poster": "images/posters/campanha-15.webp" },
+    { "src": "https://yorkshire.sstechnologies-cloud.com/videos/emocoes-reais/campanha-16.mp4", "poster": "images/posters/campanha-16.webp" },
+    { "src": "https://yorkshire.sstechnologies-cloud.com/videos/emocoes-reais/campanha-17.mp4", "poster": "images/posters/campanha-17.webp" },
+    { "src": "https://yorkshire.sstechnologies-cloud.com/videos/emocoes-reais/campanha-18.mp4", "poster": "images/posters/campanha-18.webp" }
   ]
 }
