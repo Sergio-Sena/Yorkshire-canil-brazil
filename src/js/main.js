@@ -45,6 +45,18 @@ if (formLead) {
     let aberto = false;
     const abrir = () => { if (aberto) return; aberto = true; window.open(wppUrl, "_blank"); };
 
+    // Enhanced Conversions — hash SHA-256 do telefone para recuperar atribuição sem cookie
+    const phoneNormalized = "+55" + cleaned;
+    const hashPhone = async (str) => {
+      const buf = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(str));
+      return Array.from(new Uint8Array(buf)).map(b => b.toString(16).padStart(2, "0")).join("");
+    };
+    hashPhone(phoneNormalized).then(hashedPhone => {
+      if (typeof gtag !== "undefined") {
+        gtag("set", "user_data", { phone_number: hashedPhone });
+      }
+    });
+
     if (typeof gtag !== "undefined") gtag("event", "conversion", { send_to: "AW-17082407599/GwLWCJ__4MgaEK-1w9E_", event_callback: abrir });
     window.dataLayer = window.dataLayer || [];
     dataLayer.push({
