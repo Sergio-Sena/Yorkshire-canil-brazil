@@ -130,7 +130,8 @@ Bot:         AWS Lambda + DynamoDB (conta AWS separada)
 | 14/12/2026 | **16 keywords pausadas** no grupo 01-Compra (preço + canil/criador) — CPL acima do teto R$15 |
 | 14/12/2026 | **"biewer terrier" negativado** — 21 negativas ativas no total |
 | 14/12/2026 | **Painel gestor atualizado** — abas Campanhas/Keywords/Horários/Qualidade + card Eficiência vs CPA Teto |
-| 14/12/2026 | **PageSpeed mobile**: otimizações aplicadas (GTM adiado para window.load + hero images via CloudFront) |
+| 14/12/2026 | **PageSpeed mobile**: 85 → **94** (GTM adiado para window.load + hero images via CloudFront) |
+| 14/12/2026 | FCP 2,7s → 0,9s / LCP 3,7s → 3,1s / Speed Index 2,7s → 1,7s / Core Web Vitals reais: LCP 1,8s / INP 146ms / CLS 0 ✅ |
 | 14/12/2026 | **Próxima verificação: 21/12** — leitura 7d pós-pausas + primeiros dados Demand Gen |
 
 ---
