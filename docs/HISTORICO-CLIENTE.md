@@ -107,6 +107,31 @@ Bot:         AWS Lambda + DynamoDB (conta AWS separada)
 | 17/11/2026 | EventBridge `ss-yorkshire-stories-noite` desativado — publicação 1x/dia |
 | 17/11/2026 | Step Function `ss-yorkshire-stories-flow` — lista S3 → loop MaxConcurrency:1 → publica → wait 90s |
 | 17/11/2026 | Mídias locais em `C:\Projetos Git\Yorkshire-canil-brazil\Stories midias\` |
+| 27/11/2026 | **12 imagens AD_IMAGE subidas** na Search [08.26] — 6 landscape + 6 square |
+| 27/11/2026 | **8 SaveClips reprovados removidos** da Search via CampaignAsset remove |
+| 27/11/2026 | PMax asset group `6640446336` — script `_substituir-assets-yorkshire.mjs` pronto mas **NÃO executado** |
+| 28/11/2026 | **PageSpeed corrigido**: performance 64 → 84-89 (preload posters + media.json) |
+| 28/11/2026 | **Core Web Vitals reais aprovados**: LCP 1,7s / INP 158ms / CLS 0 |
+| 28/11/2026 | **Navegação agêntica**: 2/3 → 3/3 (llms.txt com seção de páginas) |
+| 28/11/2026 | **Acessibilidade**: 95 | SEO: 100 |
+| 30/11/2026 | **Call com Thiago** — 435 contatos/30d a ~R$15/contato, 16% taxa de conversão, CTR canil yorkshire 37% |
+| 30/11/2026 | Budget ajustado R$220 → R$242/dia (+R$660/mês) |
+| 30/11/2026 | Target CPA definido em R$15–16 |
+| 30/11/2026 | Higiene criativa: imagens reprovadas removidas → pontuação de otimização 82% |
+| 30/11/2026 | PMax adiado para após Customer Match + blindagem de mensuração |
+| 30/11/2026 | Cloudflare Tag Gateway: .com.br precisa entrar na Cloudflare antes de ativar (DNS ainda no Registro.br) |
+| 30/11/2026 | Auction Insights: Yorkshire lidera impressões (18,47%) — pestinhasdog.com.br mais agressivo em 1ª posição (64,79%) |
+| 30/11/2026 | Customer Match: lista `Yorkshire - Clientes Contratos` criada e subida (73 clientes) |
+| 01/12/2026 | Audiências vinculadas em Observação na campanha Search: `Todos os visitantes`, `AdWords optimized list`, `Todos os usuários que fizeram uma conversão`, `Clientes Contratos`, `Amantes de animais`, `Amantes de cachorros`, `Comida e produtos para animais` |
+| 30/11/2026 | Próxima call: **07/12 às 16h** — leitura 7d keywords + Customer Match + Cloudflare |
+| 14/12/2026 | **Reunião Vinícius Torres** — aprovação para ativar Demand Gen |
+| 14/12/2026 | **Demand Gen ativada** — campanha `24636393316`, R$26/dia, público All Converters + All visitors, geo SP |
+| 14/12/2026 | **Search reduzida** R$242 → R$216/dia — total mantido em R$242/dia |
+| 14/12/2026 | **16 keywords pausadas** no grupo 01-Compra (preço + canil/criador) — CPL acima do teto R$15 |
+| 14/12/2026 | **"biewer terrier" negativado** — 21 negativas ativas no total |
+| 14/12/2026 | **Painel gestor atualizado** — abas Campanhas/Keywords/Horários/Qualidade + card Eficiência vs CPA Teto |
+| 14/12/2026 | **PageSpeed mobile**: otimizações aplicadas (GTM adiado para window.load + hero images via CloudFront) |
+| 14/12/2026 | **Próxima verificação: 21/12** — leitura 7d pós-pausas + primeiros dados Demand Gen |
 
 ---
 
@@ -142,17 +167,23 @@ DynamoDB Streams: NÃO habilitado (necessário para LIH)
 
 ## ⏳ Pendências
 
-- [ ] **Solicitar acesso editor ao Thiago no Google Ads (550-651-2270)** — atualmente só visualizador
-- [ ] Pausar `"filhotes de yorkshire a venda"` — QS 2, baixa qualidade, CTR 5,52%
-- [ ] Pausar `"yorkshire micro a venda"` — R$60,77/conv (3x acima da média)
-- [ ] Pausar `"yorkshire canil brazil"` (frase) — R$73,84/conv, manter só correspondência exata
-- [ ] Pausar `"quanto custa um filhote de yorkshire"` — QS 3, 0 conversões
-- [ ] Adicionar `[melhor canil de yorkshire sp]` (exata) → grupo 02 - Canil e criador
-- [ ] Adicionar `[yorkshire venda]` (exata) → grupo 01 - Compra
-- [ ] Reduzir lance entre 3h-5h (3 conversões, R$48 gastos no período)
-- [ ] Tique ✔️ no painel do Thiago para clientes com `human_takeover: true` — verificar
-- [ ] Bug loop infinito: bot respondendo em loop às mensagens de encerramento (número 6040)
-- [ ] Análise tráfego orgânico — usar Cheveux como referência para aplicar no Yorkshire
+### 🔴 Alta prioridade — verificação 21/12
+- [ ] **Leitura 7d pós-pausas** — 16 keywords pausadas em 14/12, verificar CPL geral e volume
+- [ ] **Demand Gen** — primeiras impressões/cliques aparecendo? CPL abaixo de R$15?
+- [ ] **"yorkshire terrier preço"** — CPL R$21,64 em 14/12, 44% acima do teto — pausar se não melhorou
+- [ ] **Customer Match**: rodar `scripts/_subir-customer-match-yorkshire.mjs` — 73 clientes prontos
+- [ ] **PMax asset group**: rodar `scripts/_substituir-assets-yorkshire.mjs` (remove 20 reprovados + vincula square + cria portrait)
+
+### 🟢 Backlog
+- [ ] Pausar `"filhotes de yorkshire a venda"` — QS 2, CTR 5,52%
+- [ ] Pausar `"yorkshire micro a venda"` — R$60,77/conv
+- [ ] Pausar `"yorkshire canil brazil"` (frase) — R$73,84/conv
+- [ ] Pausar `"quanto custa um filhote de yorkshire"` — QS 3, 0 conv
+- [ ] Adicionar `[melhor canil de yorkshire sp]` → grupo 02
+- [ ] Adicionar `[yorkshire venda]` → grupo 01
+- [ ] Reduzir lance 3h–5h (3 conv, R$48 gastos)
+- [ ] Bug loop infinito bot (número 6040)
+- [ ] Análise tráfego orgânico (referência Cheveux)
 
 ---
 
