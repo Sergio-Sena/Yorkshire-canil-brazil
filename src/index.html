@@ -233,7 +233,9 @@
     />
     <link rel="stylesheet" href="css/style.css" />
     <link rel="preload" href="data/media.json" as="fetch" crossorigin />
-    <link rel="preload" href="images/posters/natv-Video1.webp" as="image" fetchpriority="high" />
+    <link rel="preload" href="images/posters/natv-Video1.webp" as="image" />
+    <link rel="preload" href="images/hero-banner-mobile.webp" as="image" media="(max-width: 767px)" fetchpriority="high" />
+    <link rel="preload" href="images/hero-banner.webp" as="image" media="(min-width: 768px)" fetchpriority="high" />
   </head>
   <body>
     <!-- Google Tag Manager (noscript) -->
@@ -252,6 +254,8 @@
           src="images/logo.webp"
           alt="Yorkshire Canil Brazil"
           class="logo-img header-logo"
+          width="1254"
+          height="1254"
         />
       </a>
       <nav aria-label="Navegação principal">
@@ -286,6 +290,8 @@
             class="hero-banner"
             loading="eager"
             fetchpriority="high"
+            width="1600"
+            height="900"
           />
         </picture>
         <h1 class="hero-h1">Filhotes de Yorkshire Terrier com Pedigree</h1>
