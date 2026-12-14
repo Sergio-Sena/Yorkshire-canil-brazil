@@ -70,29 +70,24 @@
 
     <title>Melhor Canil de Yorkshires do Brasil | Yorkshire Canil Brazil</title>
 
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-17082407599"></script>
+    <!-- Google tag (gtag.js) + GTM — carregados após window.load para não bloquear LCP -->
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
       gtag('config', 'AW-17082407599');
+      window.addEventListener('load', function() {
+        var s = document.createElement('script');
+        s.async = true;
+        s.src = 'https://www.googletagmanager.com/gtag/js?id=AW-17082407599';
+        document.head.appendChild(s);
+        window.dataLayer.push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
+        var g = document.createElement('script');
+        g.async = true;
+        g.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-T4PZ5F9S';
+        document.head.appendChild(g);
+      });
     </script>
-
-    <!-- Google Tag Manager -->
-    <script>
-      (function (w, d, s, l, i) {
-        w[l] = w[l] || [];
-        w[l].push({ "gtm.start": new Date().getTime(), event: "gtm.js" });
-        var f = d.getElementsByTagName(s)[0],
-          j = d.createElement(s),
-          dl = l != "dataLayer" ? "&l=" + l : "";
-        j.async = true;
-        j.src = "https://www.googletagmanager.com/gtm.js?id=" + i + dl;
-        f.parentNode.insertBefore(j, f);
-      })(window, document, "script", "dataLayer", "GTM-T4PZ5F9S");
-    </script>
-    <!-- End Google Tag Manager -->
 
     <!-- Meta Pixel (Facebook/Instagram) -->
     <!-- Substitua SEU_PIXEL_ID pelo ID do pixel do Meta Business -->
@@ -234,8 +229,8 @@
     <link rel="stylesheet" href="css/style.css" />
     <link rel="preload" href="data/media.json" as="fetch" crossorigin />
     <link rel="preload" href="images/posters/natv-Video1.webp" as="image" />
-    <link rel="preload" href="images/hero-banner-mobile.webp" as="image" media="(max-width: 767px)" fetchpriority="high" />
-    <link rel="preload" href="images/hero-banner.webp" as="image" media="(min-width: 768px)" fetchpriority="high" />
+    <link rel="preload" href="https://d10mjoe1zes9j1.cloudfront.net/yorkshire/images/hero-banner-mobile.webp" as="image" media="(max-width: 767px)" fetchpriority="high" />
+    <link rel="preload" href="https://d10mjoe1zes9j1.cloudfront.net/yorkshire/images/hero-banner.webp" as="image" media="(min-width: 768px)" fetchpriority="high" />
   </head>
   <body>
     <!-- Google Tag Manager (noscript) -->
@@ -281,11 +276,11 @@
       <section id="inicio" aria-label="Apresentação">
         <picture>
           <source
-            srcset="images/hero-banner-mobile.webp"
+            srcset="https://d10mjoe1zes9j1.cloudfront.net/yorkshire/images/hero-banner-mobile.webp"
             media="(max-width: 767px)"
           />
           <img
-            src="images/hero-banner.webp"
+            src="https://d10mjoe1zes9j1.cloudfront.net/yorkshire/images/hero-banner.webp"
             alt="Filhotes de Yorkshire Terrier com pedigree, do Yorkshire Canil Brazil, campeão nacional e sul-americano"
             class="hero-banner"
             loading="eager"
