@@ -1245,6 +1245,14 @@ footer {
   color: #f00;
 }
 
+.social-tiktok {
+  color: #000;
+}
+
+[data-theme="dark"] .social-tiktok {
+  color: #fff;
+}
+
 .social-whatsapp {
   color: #25d366;
 }
@@ -1255,6 +1263,17 @@ footer {
 }
 
 
+
+#depoimentos {
+  text-align: center;
+}
+
+.depoimento-estrelas {
+  color: #f59e0b;
+  font-size: 1.1rem;
+  margin-bottom: var(--spacing-xs);
+  letter-spacing: 2px;
+}
 
 /* ===== WHATSAPP FLOAT ===== */
 .whatsapp-float {
