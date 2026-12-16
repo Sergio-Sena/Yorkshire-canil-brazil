@@ -1422,7 +1422,12 @@ footer {
   font-style: italic;
 }
 
-.blog-post a:last-of-type {
+.blog-post a:last-of-type:not(p a) {
+  margin-top: var(--spacing-md);
+}
+
+.blog-post .btn-primary {
+  display: inline-block;
   margin-top: var(--spacing-md);
 }
 
