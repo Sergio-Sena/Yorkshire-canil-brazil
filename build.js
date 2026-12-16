@@ -55,7 +55,7 @@ async function build() {
     for (const file of fs.readdirSync(cssSrc).filter(f => f.endsWith(".css"))) {
       const input = fs.readFileSync(path.join(cssSrc, file), "utf8");
       const output = new CleanCSS({}).minify(input);
-      fs.writeFileSync(path.join(cssDist, file), output.styles);
+      fs.writeFileSync(path.join(cssDist, file), output.styles, "utf8");
     }
   }
 
@@ -67,20 +67,23 @@ async function build() {
     for (const file of fs.readdirSync(jsSrc).filter(f => f.endsWith(".js"))) {
       const input = fs.readFileSync(path.join(jsSrc, file), "utf8");
       const output = await minifyJS(input);
-      fs.writeFileSync(path.join(jsDist, file), output.code);
+      fs.writeFileSync(path.join(jsDist, file), output.code, "utf8");
     }
   }
+
+  const htmlMinifyOpts = {
+    collapseWhitespace: true,
+    removeComments: true,
+    minifyCSS: true,
+    minifyJS: true,
+    charset: "utf-8",
+  };
 
   // Minify HTML (root)
   for (const file of fs.readdirSync(SRC).filter(f => f.endsWith(".html"))) {
     const input = fs.readFileSync(path.join(SRC, file), "utf8");
-    const output = await minify(input, {
-      collapseWhitespace: true,
-      removeComments: true,
-      minifyCSS: true,
-      minifyJS: true,
-    });
-    fs.writeFileSync(path.join(DIST, file), output);
+    const output = await minify(input, htmlMinifyOpts);
+    fs.writeFileSync(path.join(DIST, file), output, "utf8");
   }
 
   // Minify HTML (blog)
@@ -90,13 +93,8 @@ async function build() {
     ensureDir(blogDist);
     for (const file of fs.readdirSync(blogSrc).filter(f => f.endsWith(".html"))) {
       const input = fs.readFileSync(path.join(blogSrc, file), "utf8");
-      const output = await minify(input, {
-        collapseWhitespace: true,
-        removeComments: true,
-        minifyCSS: true,
-        minifyJS: true,
-      });
-      fs.writeFileSync(path.join(blogDist, file), output);
+      const output = await minify(input, htmlMinifyOpts);
+      fs.writeFileSync(path.join(blogDist, file), output, "utf8");
     }
   }
 
