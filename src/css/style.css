@@ -457,8 +457,7 @@ h3 {
 
 /* ===== CTA BUTTONS (legacy) ===== */
 .cta,
-#contato a,
-.blog-post a:last-of-type {
+#contato a {
   display: inline-block;
   background: var(--color-accent);
   color: #fff;
@@ -470,8 +469,7 @@ h3 {
 }
 
 .cta:hover,
-#contato a:hover,
-.blog-post a:last-of-type:hover {
+#contato a:hover {
   background: var(--color-accent-hover);
   color: #fff;
   transform: translateY(-2px);
@@ -1420,10 +1418,6 @@ footer {
   font-size: 1.1rem;
   color: var(--color-accent);
   font-style: italic;
-}
-
-.blog-post a:last-of-type:not(p a) {
-  margin-top: var(--spacing-md);
 }
 
 .blog-post .btn-primary {
